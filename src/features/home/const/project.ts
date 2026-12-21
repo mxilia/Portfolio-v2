@@ -1,4 +1,13 @@
-export const PROJECTS = [
+export interface Project {
+  name: string;
+  assetsDir?: string;
+  tags?: string[];
+  description: string;
+  visitUrl?: string;
+  githubUrl?: string;
+}
+
+export const PROJECTS: Project[] = [
   {
     name: "Quonet - Post Forum Website",
     assetsDir: "/project/quonet",
